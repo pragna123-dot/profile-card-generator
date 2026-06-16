@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generated Profile</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="profile-card">
+
+        <img
+            src="{{ image }}"
+            alt="Profile Image"
+            class="profile-image"
+            onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png'">
+
+        <h2>{{ name }}</h2>
+
+        <p>{{ bio }}</p>
+
+        <a href="/" class="back-btn">
+            Create Another Profile
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
